@@ -63,3 +63,9 @@ O objetivo é sobreviver pelo maior tempo possível, desviar de obstáculos, enf
 - Estruturas de repetição.
 - Manipulação de listas.
 - Desenvolvimento de interfaces gráficas.
+
+## 📸 Gameplay
+
+| Menu inicial | Partida | Game Over |
+|:---:|:---:|:---:|
+| ![Menu](screenshoots/menu.png.png) | ![Gameplay](screenshoots/gameplay.png.png) | ![Game Over](screenshoots/gameover.png.png) |
